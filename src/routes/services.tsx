@@ -59,13 +59,14 @@ function ServiceItem({ name, price, desc }: { name: string; price: string; desc?
 function ServicesPage() {
   return (
     <>
-      <section className="bg-primary py-16 px-6 text-center">
-        <h1 className="font-display text-5xl sm:text-6xl">My Services</h1>
+      <PageBanner title="My Services" eyebrow="What We Offer">
         <div className="mt-6 flex justify-center gap-6 text-sm uppercase tracking-widest">
-          <a href="#newclients" className="underline underline-offset-4">New Clients</a>
-          <a href="#existingclients" className="underline underline-offset-4">Existing Clients</a>
+          <a href="#newclients" className="underline underline-offset-4 hover:opacity-70">New Clients</a>
+          <span aria-hidden>•</span>
+          <a href="#existingclients" className="underline underline-offset-4 hover:opacity-70">Existing Clients</a>
         </div>
-      </section>
+      </PageBanner>
+
 
       <section id="newclients" className="max-w-3xl mx-auto px-6 py-16">
         <h2 className="font-display text-4xl mb-2">New Client</h2>

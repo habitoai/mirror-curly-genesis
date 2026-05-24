@@ -72,17 +72,21 @@ export const Route = createFileRoute("/policies")({
 function Policies() {
   return (
     <>
-      <section className="bg-primary py-16 px-6 text-center">
-        <h1 className="font-display text-5xl sm:text-6xl">Policies</h1>
-      </section>
-      <section className="max-w-3xl mx-auto px-6 py-16 space-y-12">
-        {sections.map((s) => (
-          <article key={s.title}>
-            <h2 className="font-display text-2xl sm:text-3xl mb-4 border-b border-primary pb-2">{s.title}</h2>
-            <div className="space-y-3 text-foreground/80 leading-relaxed">
+      <PageBanner title="Policies" eyebrow="House Rules" />
+      <section className="max-w-3xl mx-auto px-6 py-20 space-y-14">
+        {sections.map((s, i) => (
+          <article key={s.title} className="relative">
+            <span className="absolute -left-2 -top-6 font-display text-7xl text-primary/40 select-none hidden sm:block">
+              {String(i + 1).padStart(2, "0")}
+            </span>
+            <h2 className="font-display text-2xl sm:text-3xl mb-4 inline-flex items-center gap-3">
+              <Asterisk className="w-4 h-4 text-primary" /> {s.title}
+            </h2>
+            <div className="space-y-3 text-foreground/80 leading-relaxed border-l-2 border-primary pl-5">
               {s.body.map((p, i) => <p key={i}>{p}</p>)}
             </div>
           </article>
+
         ))}
       </section>
     </>
