@@ -16,9 +16,10 @@ export function PageBanner({ title, eyebrow, children }: { title: string; eyebro
         <div className="mt-4 flex justify-center"><Asterisk className="w-5 h-5" /></div>
         {children}
       </div>
-      <div className="absolute bottom-0 left-0 right-0 rotate-180 text-background">
-        <SectionDivider />
+      <div className="absolute bottom-0 left-0 right-0 rotate-180">
+        <SectionDivider className="text-background" />
       </div>
+
     </section>
   );
 }
