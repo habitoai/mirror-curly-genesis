@@ -1,4 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { Marquee, CurlBlob, SectionDivider, StampBadge, Asterisk } from "@/components/Decor";
+
 
 const HERO_IMG = "https://images.squarespace-cdn.com/content/v1/619d37908df1a4495baac08e/1638487030449-J3APVADEPR1LGQ2R11BU/unsplash-image-fAEF1KP_j_s.jpg";
 const TESSA_IMG = "https://images.squarespace-cdn.com/content/v1/619d37908df1a4495baac08e/06f0459e-fef2-42ca-8e7d-b721b1386370/Screen+Shot+2021-12-08+at+1.24.12+PM.png";
