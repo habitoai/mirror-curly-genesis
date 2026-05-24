@@ -1,4 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { PageBanner } from "@/components/PageBanner";
+import { Asterisk } from "@/components/Decor";
 
 const sections = [
   {

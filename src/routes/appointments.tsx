@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { MapPin, Mail, Phone } from "lucide-react";
+import { PageBanner } from "@/components/PageBanner";
 
 const hours = [
   ["Sunday", "Closed"],

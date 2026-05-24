@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { PageBanner } from "@/components/PageBanner";
 
 const newClient = [
   { name: "New Client", price: "$185", desc: "This service is for new clients looking to partner with a professional stylist to start a healthy hair regimen and make frequent visits to the Salon. Includes any treatments needed (hair detox, olaplex treatment or scalp treatment). You can pick any existing client style of choice. Doesn't include hands on or product education. Doesn't include a haircut. Client must shampoo, condition and detangle hair 7-10 days before appointment." },

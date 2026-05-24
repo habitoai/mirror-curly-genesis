@@ -1,4 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { PageBanner } from "@/components/PageBanner";
+
 
 const images = [
   "https://images.squarespace-cdn.com/content/v1/619d37908df1a4495baac08e/d4e1f6a4-271d-4d21-8eb1-6ea34301b5ca/Screen+Shot+2021-12-25+at+11.53.59+PM.png",
@@ -41,22 +43,25 @@ export const Route = createFileRoute("/gallery")({
 function Gallery() {
   return (
     <>
-      <section className="bg-primary py-16 px-6 text-center">
-        <h1 className="font-display text-5xl sm:text-6xl">Gallery</h1>
-      </section>
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 py-16">
+      <PageBanner title="Gallery" eyebrow="Curls in the Wild" />
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 py-20">
+
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
           {images.map((src, i) => (
-            <a key={src} href={src} target="_blank" rel="noreferrer" className="block overflow-hidden bg-secondary group">
+            <a key={src} href={src} target="_blank" rel="noreferrer" className={`relative block overflow-hidden bg-secondary group ${i % 5 === 0 ? "md:row-span-2 md:col-span-1" : ""}`}>
               <img
                 src={src}
                 alt={`Curly hair style ${i + 1}`}
                 loading="lazy"
-                className="w-full aspect-square object-cover group-hover:scale-105 transition-transform duration-500"
+                className="w-full h-full aspect-square object-cover group-hover:scale-110 transition-transform duration-700"
               />
+              <div className="absolute inset-0 bg-foreground/0 group-hover:bg-foreground/30 transition-colors flex items-end p-3">
+                <span className="text-primary text-xs uppercase tracking-widest font-semibold opacity-0 group-hover:opacity-100 transition-opacity">View ↗</span>
+              </div>
             </a>
           ))}
         </div>
+
       </section>
     </>
   );
