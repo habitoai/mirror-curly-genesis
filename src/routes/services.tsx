@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { PageBanner } from "@/components/PageBanner";
 
 const newClient = [
   { name: "New Client", price: "$185", desc: "This service is for new clients looking to partner with a professional stylist to start a healthy hair regimen and make frequent visits to the Salon. Includes any treatments needed (hair detox, olaplex treatment or scalp treatment). You can pick any existing client style of choice. Doesn't include hands on or product education. Doesn't include a haircut. Client must shampoo, condition and detangle hair 7-10 days before appointment." },
@@ -58,13 +59,14 @@ function ServiceItem({ name, price, desc }: { name: string; price: string; desc?
 function ServicesPage() {
   return (
     <>
-      <section className="bg-primary py-16 px-6 text-center">
-        <h1 className="font-display text-5xl sm:text-6xl">My Services</h1>
+      <PageBanner title="My Services" eyebrow="What We Offer">
         <div className="mt-6 flex justify-center gap-6 text-sm uppercase tracking-widest">
-          <a href="#newclients" className="underline underline-offset-4">New Clients</a>
-          <a href="#existingclients" className="underline underline-offset-4">Existing Clients</a>
+          <a href="#newclients" className="underline underline-offset-4 hover:opacity-70">New Clients</a>
+          <span aria-hidden>•</span>
+          <a href="#existingclients" className="underline underline-offset-4 hover:opacity-70">Existing Clients</a>
         </div>
-      </section>
+      </PageBanner>
+
 
       <section id="newclients" className="max-w-3xl mx-auto px-6 py-16">
         <h2 className="font-display text-4xl mb-2">New Client</h2>

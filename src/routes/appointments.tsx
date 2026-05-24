@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { MapPin, Mail, Phone } from "lucide-react";
+import { PageBanner } from "@/components/PageBanner";
 
 const hours = [
   ["Sunday", "Closed"],
@@ -26,9 +27,8 @@ export const Route = createFileRoute("/appointments")({
 function Appointments() {
   return (
     <>
-      <section className="bg-primary py-16 px-6 text-center">
-        <h1 className="font-display text-5xl sm:text-6xl">Book an appointment.</h1>
-      </section>
+      <PageBanner title="Book an appointment." eyebrow="See You Soon" />
+
 
       <section className="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-3 gap-10">
         <div className="space-y-8 md:col-span-1">
