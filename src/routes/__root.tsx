@@ -56,6 +56,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "description", content: "Naturally curly hair specialist in Oakbrook Terrace, IL. The art, science, and education of curly and coily hair with Tessa." },
       { property: "og:title", content: "Curly Coily Bella Mia" },
       { property: "og:type", content: "website" },
+      { name: "twitter:title", content: "Curly Coily Bella Mia" },
+      { property: "og:description", content: "Naturally curly hair specialist in Oakbrook Terrace, IL. The art, science, and education of curly and coily hair with Tessa." },
+      { name: "twitter:description", content: "Naturally curly hair specialist in Oakbrook Terrace, IL. The art, science, and education of curly and coily hair with Tessa." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/0cfeca04-f05e-4284-9633-ce30d3c49541/id-preview-22d58bc5--8b2bb222-eb0f-448a-8d8e-c80e0f779a86.lovable.app-1779609470946.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/0cfeca04-f05e-4284-9633-ce30d3c49541/id-preview-22d58bc5--8b2bb222-eb0f-448a-8d8e-c80e0f779a86.lovable.app-1779609470946.png" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
